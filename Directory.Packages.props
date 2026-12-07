@@ -5,7 +5,7 @@
     <AspireVersion>13.6.5</AspireVersion>
     <OTelVersion>1.21.0</OTelVersion>
     <AspNetCoreVersion>10.0.15</AspNetCoreVersion>
-    <ExtensionsVersion>10.11.0</ExtensionsVersion>
+    <ExtensionsVersion>10.11.1</ExtensionsVersion>
   </PropertyGroup>
   <ItemGroup Label="Aspire hosting">
     <PackageVersion Include="Aspire.Hosting.PostgreSQL" Version="$(AspireVersion)" />
